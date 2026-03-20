@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP TRUST | Home - Empowering Lives</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        :root {
+            --primary: #004b8a;
+            --teal: #00c4cc;
+            --light: #f8f9fa;
+        }
+
+        /* --- Navigation Menu --- */
+        header {
+            background: #fff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 1.4rem;
+        }
+
+        .logo img { height: 40px; margin-right: 10px; }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        nav ul li a:hover { color: var(--teal); }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,75,138,0.7), rgba(0,75,138,0.7)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2000&auto=format');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; max-width: 700px; margin-bottom: 30px; }
+
+        /* --- Buttons Container --- */
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary { background: var(--teal); color: white; }
+        .btn-outline { border: 2px solid white; color: white; }
+        .btn-donate { background: #e74c3c; color: white; }
+
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+        /* Footer */
+        footer { background: #222; color: #fff; padding: 20px; text-align: center; }
+
+        @media (max-width: 768px) {
+            nav { display: none; } /* Mobile par menu chupa diya, aap toggle bana sakte hain */
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src=" 2.jpg " alt="Logo">
+        AP TRUST
+    </a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="work.html">Our Work</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="daan.html" class="btn btn-donate" style="padding: 8px 15px;">Daan Karein</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Manavta Ki Seva Mein Ek Kadam</h1>
+    <p>AP TRUST ke saath judkar garib aur zarooratmand logon ki zindagi mein badlav layein.</p>
+    
+    <div class="btn-group">
+        <a href="volunteer.html" class="btn btn-primary"><i class="fas fa-hands-helping"></i> Volunteer Banein</a>
+        <a href="work.html" class="btn btn-outline"><i class="fas fa-briefcase"></i> Hamara Kaam</a>
+        <a href="gallery.html" class="btn btn-outline"><i class="fas fa-image"></i> Gallery</a>
+        <a href="about.html" class="btn btn-outline"><i class="fas fa-info-circle"></i> About Us</a>
+        <a href="contact.html" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="daan.html" class="btn btn-donate"><i class="fas fa-heart"></i> Abhi Daan Karein</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 AP TRUST. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

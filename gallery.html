@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | AP TRUST - Jagrukta Mission</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        :root {
+            --primary: #004b8a;
+            --teal: #00c4cc;
+            --dark: #1a1a1a;
+            --bg-light: #f4f7f6;
+        }
+
+        body { background-color: var(--bg-light); color: #333; }
+
+        /* Header Navigation */
+        header {
+            background: #fff; padding: 15px 5%; display: flex;
+            justify-content: space-between; align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed;
+            width: 100%; top: 0; z-index: 1000;
+        }
+        .logo { display: flex; align-items: center; font-weight: 700; color: var(--primary); text-decoration: none; font-size: 1.2rem; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: 500; font-size: 0.9rem; }
+        nav ul li a:hover, nav ul li a.active { color: var(--primary); }
+
+        /* Gallery Hero Section */
+        .gallery-hero {
+            margin-top: 80px;
+            background: var(--primary);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .gallery-hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .gallery-hero p { font-size: 1.1rem; opacity: 0.9; }
+
+        /* --- Burner Gallery Grid --- */
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        /* Burner/Poster Style */
+        .burner-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            position: relative;
+            transition: 0.3s;
+        }
+        .burner-card:hover { transform: translateY(-10px); }
+
+        .burner-img {
+            width: 100%;
+            height: 400px; /* Thoda lamba poster look */
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        /* Poster Text Overlay */
+        .burner-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 30px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            color: white;
+        }
+
+        .burner-overlay h2 { font-size: 1.5rem; margin-bottom: 10px; color: var(--teal); }
+        .burner-overlay p { font-size: 0.95rem; margin-bottom: 20px; line-height: 1.4; }
+
+        .btn-action {
+            display: inline-block;
+            padding: 10px 20px;
+            background: var(--teal);
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        /* Motivation Ribbon */
+        .ribbon {
+            position: absolute;
+            top: 20px;
+            right: -10px;
+            background: #e74c3c;
+            color: white;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        footer { background: var(--dark); color: white; padding: 30px; text-align: center; margin-top: 50px; }
+
+        @media (max-width: 600px) {
+            .gallery-hero h1 { font-size: 1.8rem; }
+            .burner-img { height: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">AP TRUST</a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="work.html">Our Work</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="daan.html" style="color: #e74c3c; font-weight: bold;">Daan Karein</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="gallery-hero">
+    <h1>Jagrukta Gallery</h1>
+    <p>Hamara sankalp: Har bacche ko mile shiksha aur rehne ke liye ek surakshit ghar.</p>
+</section>
+
+<div class="container">
+    <div class="gallery-grid">
+        
+        <div class="burner-card">
+            <div class="ribbon">NO. 1 IN EDUCATION</div>
+            <div class="burner-img" style="AP_Trust.png"></div>
+            <div class="burner-overlay">
+                <h2>Shiksha Se Roshan Bhavishya</h2>
+                <p>Hum online zaroor hain, lekin ground level par bacchon ki padhai ke liye hamara yogdaan sabse upar hai. Aaj hi ek bache ki fees ka sahara banein.</p>
+                <a href="daan.html" class="btn-action">Sahyog Karein</a>
+            </div>
+        </div>
+
+        <div class="burner-card">
+            <div class="ribbon">NO. 1 IN SHELTER</div>
+            <div class="burner-img" style="background-image: url('AP_Trust.png');"></div>
+            <div class="burner-overlay">
+                <h2>Surakshit Rehna, Khushal Jeevan</h2>
+                <p>Bacchon ko sadak se uthakar ek izzatdar ghar dene mein AP TRUST hamesha aage raha hai. Hum rehne ke intezam mein best hain.</p>
+                <a href="daan.html" class="btn-action">Ghar Banane Mein Madad Karein</a>
+            </div>
+        </div>
+
+        <div class="burner-card">
+            <div class="ribbon">JOIN THE MISSION</div>
+            <div class="burner-img" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1000&auto=format');"></div>
+            <div class="burner-overlay">
+                <h2>Aapka Ek Kadam, Dusron Ki Khushi</h2>
+                <p>Jagruk banein! Samaj mein badlav tabhi aayega jab hum bacchon ki seva ko apna kartavya samjhenge. AP TRUST ke saath volunteer banein.</p>
+                <a href="volunteer.html" class="btn-action">Volunteer Banein</a>
+            </div>
+        </div>
+
+        <div class="burner-card">
+            <div class="ribbon">HEALTH FIRST</div>
+            <div class="burner-img" style="background-image: url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb8?q=80&w=1000&auto=format');"></div>
+            <div class="burner-overlay">
+                <h2>Paushtik Aahar, Swasth Bacche</h2>
+                <p>Har bacche ko milna chahiye swasth khana. Hamari kitchen team rozana hazaron bacchon tak taaza aur sehatmand bhojan pahunchati hai.</p>
+                <a href="daan.html" class="btn-action">Ration Donte Karein</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 AP TRUST | Empowering Lives, Building Futures.</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>

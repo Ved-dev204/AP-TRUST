@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AP TRUST - Humse Judein</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        :root {
+            --primary: #004b8a;
+            --whatsapp: #25D366;
+            --instagram: #E1306C;
+            --facebook: #1877F2;
+            --gmail: #DB4437;
+            --bg-light: #f8fafc;
+        }
+
+        body { background-color: var(--bg-light); color: #333; line-height: 1.6; }
+
+        /* Header Navigation */
+        header {
+            background: #fff; padding: 15px 5%; display: flex;
+            justify-content: space-between; align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed;
+            width: 100%; top: 0; z-index: 1000;
+        }
+        .logo { display: flex; align-items: center; font-weight: 700; color: var(--primary); text-decoration: none; font-size: 1.2rem; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: 500; font-size: 0.9rem; }
+
+        /* Contact Hero Section */
+        .contact-hero {
+            margin-top: 80px;
+            background: linear-gradient(45deg, var(--primary), #003366);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .contact-hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
+        .contact-hero p { font-size: 1.2rem; opacity: 0.9; max-width: 700px; margin: 0 auto; }
+
+        /* --- Contact Buttons Grid --- */
+        .contact-container {
+            max-width: 900px;
+            margin: -50px auto 50px auto; /* Hero ke upar thoda overlap */
+            padding: 0 20px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        /* Base Button Style */
+        .contact-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-bottom: 5px solid transparent;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .contact-card i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .contact-card h3 { font-size: 1.2rem; margin-bottom: 5px; }
+        .contact-card p { font-size: 0.9rem; color: #666; font-weight: 500; }
+
+        /* Individual Button Colors */
+        .btn-whatsapp { border-color: var(--whatsapp); }
+        .btn-whatsapp i { color: var(--whatsapp); }
+        
+        .btn-call { border-color: var(--primary); }
+        .btn-call i { color: var(--primary); }
+
+        .btn-gmail { border-color: var(--gmail); }
+        .btn-gmail i { color: var(--gmail); }
+
+        .btn-insta { border-color: var(--instagram); }
+        .btn-insta i { color: var(--instagram); }
+
+        .btn-fb { border-color: var(--facebook); }
+        .btn-fb i { color: var(--facebook); }
+
+        /* Motivation Note */
+        .contact-note {
+            text-align: center;
+            margin-top: 60px;
+            padding: 40px;
+            background: #fff;
+            border-radius: 15px;
+            border: 1px dashed var(--primary);
+        }
+        .contact-note h2 { color: var(--primary); margin-bottom: 15px; }
+
+        footer { background: #1a1a1a; color: white; padding: 30px; text-align: center; }
+
+        @media (max-width: 600px) {
+            .contact-hero h1 { font-size: 2rem; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">AP TRUST</a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="work.html">Our Work</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html" style="color:var(--primary)">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact-hero">
+    <h1>Humse Sampark Karein</h1>
+    <p>Aapka ek sawaal ya ek sujhav kisi masoom bacche ki zindagi badalne mein madad kar sakta hai. Humse judne ke liye niche diye gaye buttons ka upyog karein.</p>
+</section>
+
+<div class="contact-container">
+    <div class="contact-grid">
+        
+        <a href="https://wa.me/917665909958" target="_blank" class="contact-card btn-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            <h3>WhatsApp</h3>
+            <p>7665909958</p>
+        </a>
+
+        <a href="tel:7665909958" class="contact-card btn-call">
+            <i class="fas fa-phone-alt"></i>
+            <h3>Direct Call</h3>
+            <p>7665909958</p>
+        </a>
+
+        <a href="mailto:aptrustofficial@gmail.com" class="contact-card btn-gmail">
+            <i class="fas fa-envelope"></i>
+            <h3>Email Us</h3>
+            <p>aptrustofficial@gmail.com</p>
+        </a>
+
+        <a href="https://instagram.com/ap_trust_official" target="_blank" class="contact-card btn-insta">
+            <i class="fab fa-instagram"></i>
+            <h3>Instagram</h3>
+            <p>@ap_trust_official</p>
+        </a>
+
+        <a href="https://facebook.com/APTRUSTOFFICIAL" target="_blank" class="contact-card btn-fb">
+            <i class="fab fa-facebook-f"></i>
+            <h3>Facebook</h3>
+            <p>AP TRUST OFFICIAL</p>
+        </a>
+
+    </div>
+
+    <div class="contact-note">
+        <h2>Seva Hi Parmo Dharma</h2>
+        <p>Hum online platform ke madhyam se poore desh mein bacchon ki shiksha aur rehne ke liye pratibadh hain. Agar aap koi bada donation ya collaboration karna chahte hain, toh humein direct call karein.</p>
+        <p style="margin-top: 10px; font-weight: bold; color: var(--primary);">"Aao milkar bacchon ka bhavishya sawarein."</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 AP TRUST | Empowering Lives, Building Futures.</p>
+</footer>
+
+</body>
+</html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>

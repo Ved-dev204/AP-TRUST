@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work | AP TRUST - Seva Hi Lakshya</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        :root {
+            --primary: #004b8a;
+            --teal: #00c4cc;
+            --dark: #1a1a1a;
+            --accent: #f39c12;
+            --bg-light: #fdfdfd;
+        }
+
+        body { background-color: var(--bg-light); color: #333; line-height: 1.6; }
+
+        /* Header Navigation */
+        header {
+            background: #fff; padding: 15px 5%; display: flex;
+            justify-content: space-between; align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed;
+            width: 100%; top: 0; z-index: 1000;
+        }
+        .logo { display: flex; align-items: center; font-weight: 700; color: var(--primary); text-decoration: none; font-size: 1.2rem; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: 500; font-size: 0.9rem; }
+
+        /* Work Hero Section */
+        .work-hero {
+            margin-top: 80px;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1500&auto=format');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .work-hero h1 { font-size: 3rem; margin-bottom: 15px; text-transform: uppercase; }
+        .work-hero p { font-size: 1.2rem; max-width: 800px; margin: 0 auto; font-style: italic; }
+
+        /* --- Work Details Section --- */
+        .container { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+
+        .work-row {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            margin-bottom: 80px;
+        }
+        .work-row:nth-child(even) { flex-direction: row-reverse; }
+
+        .work-text { flex: 1; }
+        .work-img { flex: 1; position: relative; }
+        .work-img img { width: 100%; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+
+        .work-text h2 { font-size: 2.2rem; color: var(--primary); margin-bottom: 20px; position: relative; }
+        .work-text h2::after { content: ''; display: block; width: 60px; height: 4px; background: var(--teal); margin-top: 10px; }
+        .work-text p { font-size: 1.1rem; color: #555; margin-bottom: 20px; text-align: justify; }
+
+        .work-list { list-style: none; }
+        .work-list li { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; font-weight: 600; color: #444; }
+        .work-list li i { color: var(--teal); font-size: 1.2rem; }
+
+        /* Impact Stats */
+        .stats-bar {
+            background: var(--primary);
+            color: white;
+            padding: 50px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 60px;
+        }
+        .stat-item h3 { font-size: 2.5rem; color: var(--teal); }
+        .stat-item p { font-size: 1rem; text-transform: uppercase; font-weight: 600; }
+
+        footer { background: #1a1a1a; color: white; padding: 30px; text-align: center; }
+
+        @media (max-width: 768px) {
+            .work-row, .work-row:nth-child(even) { flex-direction: column; text-align: center; }
+            .work-text h2::after { margin: 10px auto; }
+            .work-hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">AP TRUST</a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="work.html" style="color:var(--primary)">Our Work</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="work-hero">
+    <h1>Hamara Prayaas</h1>
+    <p>"Zarooratmand Bacchon Ka Saath, AP TRUST Ka Haath"</p>
+</section>
+
+<div class="container">
+    
+    <div class="stats-bar">
+        <div class="stat-item">
+            <h3>500+</h3>
+            <p>Bacchon Ki Shiksha</p>
+        </div>
+        <div class="stat-item">
+            <h3>No. 1</h3>
+            <p>Accommodation Facility</p>
+        </div>
+        <div class="stat-item">
+            <h3>10k+</h3>
+            <p>Meals Served</p>
+        </div>
+        <div class="stat-item">
+            <h3>100%</h3>
+            <p>Transperancy</p>
+        </div>
+    </div>
+
+    <div class="work-row">
+        <div class="work-text">
+            <h2>Bacchon Ki Padai (Education)</h2>
+            <p>Hum vishwas karte hain ki shiksha hi gareebi se nikalne ka ekmatra rasta hai. AP TRUST har us bache tak pahunchta hai jo school nahi ja pa raha.</p>
+            <ul class="work-list">
+                <li><i class="fas fa-check-circle"></i> Digital aur Offline Classes</li>
+                <li><i class="fas fa-check-circle"></i> Free Kitabein aur Stationary</li>
+                <li><i class="fas fa-check-circle"></i> Career Guidance Programme</li>
+            </ul>
+        </div>
+        <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=800&auto=format" alt="Education Work">
+        </div>
+    </div>
+
+    <div class="work-row">
+        <div class="work-text">
+            <h2>Rehne Ki Vyavastha (Home/Shelter)</h2>
+            <p>Sadak par rehne wale masoom bacchon ke liye humne 'AP ASHRAY' banaya hai. Rehne ke yogdaan mein hum No. 1 hain kyunki hum ghar jaisa mahaul dete hain.</p>
+            <ul class="work-list">
+                <li><i class="fas fa-check-circle"></i> Surakshit aur Saaf Rehash</li>
+                <li><i class="fas fa-check-circle"></i> 24/7 Security aur Caretakers</li>
+                <li><i class="fas fa-check-circle"></i> Health aur Hygiene par focus</li>
+            </ul>
+        </div>
+        <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=800&auto=format" alt="Shelter Work">
+        </div>
+    </div>
+
+    <div class="work-row">
+        <div class="work-text">
+            <h2>Garibo Ki Madad (Social Welfare)</h2>
+            <p>Bacchon ke saath-saath hum buzurgon aur garib parivaron ki bhi madad karte hain taaki koi bhi bhookha ya be-sahara na rahe.</p>
+            <ul class="work-list">
+                <li><i class="fas fa-check-circle"></i> Monthly Ration Vitran</li>
+                <li><i class="fas fa-check-circle"></i> Medical Camps aur Free Dawaiyaan</li>
+                <li><i class="fas fa-check-circle"></i> Mahila Swarozgar Mission</li>
+            </ul>
+        </div>
+        <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=800&auto=format" alt="Social Work">
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 AP TRUST | Empowering Lives, Building Futures.</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>

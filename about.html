@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AP TRUST - No. 1 in Child Welfare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        :root {
+            --primary: #004b8a;
+            --teal: #00c4cc;
+            --accent: #e67e22; /* Orange for motivation */
+            --dark: #1a1a1a;
+        }
+
+        body { background: #fff; color: #333; line-height: 1.6; }
+
+        /* Navigation Header */
+        header {
+            background: #fff; padding: 15px 5%; display: flex;
+            justify-content: space-between; align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed;
+            width: 100%; top: 0; z-index: 1000;
+        }
+        .logo { display: flex; align-items: center; font-weight: 700; color: var(--primary); text-decoration: none; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: 500; }
+
+        /* --- SPECIAL HIGHLIGHT SECTION (Moti Headline) --- */
+        .mega-headline {
+            margin-top: 100px;
+            background: linear-gradient(135deg, var(--primary), #003366);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .mega-headline h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .mega-headline .highlight-tag {
+            background: var(--teal);
+            color: var(--dark);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        /* Mission & Motivation Content */
+        .content-section { padding: 60px 10%; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-img img { width: 100%; border-radius: 15px; box-shadow: 20px 20px 0 var(--teal); }
+
+        /* Motivation Box */
+        .motivation-card {
+            background: #f9f9f9;
+            border-left: 10px solid var(--accent);
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 0 15px 15px 0;
+        }
+        .motivation-card h2 { color: var(--accent); margin-bottom: 15px; font-size: 2rem; }
+        .motivation-card p { font-size: 1.3rem; font-style: italic; color: #555; }
+
+        /* Service Cards */
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .s-card { background: white; padding: 30px; border-radius: 15px; text-align: center; border: 1px solid #eee; transition: 0.3s; }
+        .s-card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .s-card i { font-size: 3rem; color: var(--primary); margin-bottom: 20px; }
+
+        footer { background: var(--dark); color: white; padding: 30px; text-align: center; margin-top: 50px; }
+
+        @media (max-width: 768px) {
+            .mega-headline h1 { font-size: 1.8rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">AP TRUST</a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" style="color:var(--teal)">About Us</a></li>
+            <li><a href="work.html">Our Work</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="daan.html">Daan Karein</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="mega-headline">
+    <span class="highlight-tag">#HelpingHands</span>
+    <h1>Hamara Trust Online Platform Jarur Hai, Lekin Bacchon Ki Shiksha Aur Rehne Ke Yogdaan Mein Hum "Number One" Hain!</h1>
+</section>
+
+<div class="content-section">
+    <div class="grid">
+        <div class="about-text">
+            <h2>Hum Kaun Hain?</h2>
+            <p>AP TRUST ka janm sirf ek online platform ke roop mein nahi, balki un bacchon ki awaz banne ke liye hua hai jinka koi nahi hai. Humne technology ka sahara liya hai taaki hum duniya bhar ke danya-veeron ko un bacchon se jod sakein jinhe chhat (rehne ki jagah) aur kalam (shiksha) ki sakht zaroorat hai.</p>
+            <p>Hamara vishwas hai ki jab tak desh ka har baccha school nahi jayega aur ek surakshit ghar mein nahi rahega, tab tak hamara mission adhura hai.</p>
+        </div>
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1000&auto=format" alt="Children Education">
+        </div>
+    </div>
+
+    <div class="motivation-card">
+        <h2>Jagruk Banein!</h2>
+        <p>"Aaj aapka ek chota sa faisla, kisi masoom bache ko sadak se uthakar school ki bench tak pahuncha sakta hai. Seva hi ek matra rasta hai jo hamari atma ko sukoon deta hai. Aaiye, milkar is badlav ka hissa banein!"</p>
+        <strong style="display:block; margin-top:10px; color:var(--primary)">- Team AP TRUST</strong>
+    </div>
+
+    <h2 style="text-align:center; margin-top:60px;">Hamari No. 1 Services</h2>
+    <div class="service-grid">
+        <div class="s-card">
+            <i class="fas fa-book-reader"></i>
+            <h3>Superior Education</h3>
+            <p>Hum sirf kitabein nahi dete, balki bacchon ko digital education aur sahi guidance dekar unka bhavishya sawarte hain.</p>
+        </div>
+        <div class="s-card">
+            <i class="fas fa-home"></i>
+            <h3>Best Living Facilities</h3>
+            <p>Hamara rehash (accommodation) programme bacchon ko ek ghar jaisa mahaul deta hai jahan wo surakshit aur khush rehte hain.</p>
+        </div>
+        <div class="s-card">
+            <i class="fas fa-heartbeat"></i>
+            <h3>Full Health Care</h3>
+            <p>Har bache ki sehat hamari zimmedari hai. Rozana paushtik aahar aur medical checkup hamari pehchan hai.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 AP TRUST. All Rights Reserved. | Seva Hi Parmo Dharma</p>
+</footer>
+
+</body>
+</html>
